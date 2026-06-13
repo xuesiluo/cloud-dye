@@ -1,0 +1,363 @@
+卷 软件 的文件夹 PATH 列表
+卷序列号为 6A06-A3D0
+E:.
+|   directory_tree.txt
+|   pom.xml
+|   记录项目部署测试使用步骤、用户名密码.md
+|   
++---.idea
+|       .gitignore
+|       compiler.xml
+|       encodings.xml
+|       jarRepositories.xml
+|       misc.xml
+|       uiDesigner.xml
+|       vcs.xml
+|       workspace.xml
+|       
++---dye-common
+|   |   pom.xml
+|   |   
+|   \---src
+|       +---main
+|       |   +---java
+|       |   |   \---org
+|       |   |       \---wendu
+|       |   |           \---dye
+|       |   |               +---common
+|       |   |               |   |   CommonUtils.java
+|       |   |               |   |   CurrentUser.java
+|       |   |               |   |   DataStatusEnum.java
+|       |   |               |   |   DyeConstants.java
+|       |   |               |   |   DyeControllerAdvice.java
+|       |   |               |   |   InfoTypeEnum.java
+|       |   |               |   |   ProcessDefEnum.java
+|       |   |               |   |   ProductLevelEnum.java
+|       |   |               |   |   ProductTyeEnum.java
+|       |   |               |   |   Result.java
+|       |   |               |   |   TokenDao.java
+|       |   |               |   |   TokenUtils.java
+|       |   |               |   |   
+|       |   |               |   \---page
+|       |   |               |           Page.java
+|       |   |               |           PageParam.java
+|       |   |               |           QueryAction.java
+|       |   |               |           
+|       |   |               +---dto
+|       |   |               |       GroupCheckDto.java
+|       |   |               |       InfoAddUpdDto.java
+|       |   |               |       InfoQueryDto.java
+|       |   |               |       LeaveAddUpdDto.java
+|       |   |               |       LeaveQueryDto.java
+|       |   |               |       LoginDto.java
+|       |   |               |       MenuDto.java
+|       |   |               |       RoleQueryDto.java
+|       |   |               |       
+|       |   |               +---exception
+|       |   |               |       BusinessException.java
+|       |   |               |       NotAuthenticatedException.java
+|       |   |               |       SysExceptioin.java
+|       |   |               |       
+|       |   |               \---model
+|       |   |                       Department.java
+|       |   |                       DyeGroup.java
+|       |   |                       DyePlan.java
+|       |   |                       Info.java
+|       |   |                       Module.java
+|       |   |                       ProcessDef.java
+|       |   |                       ProcessNode.java
+|       |   |                       Product.java
+|       |   |                       Role.java
+|       |   |                       Store.java
+|       |   |                       User.java
+|       |   |                       
+|       |   \---resources
+|       |           application-common.yml
+|       |           
+|       \---test
+|           \---java
+|               \---org
+|                   \---wedu
+|                       \---wdoa
+|                               JwtTest.java
+|                               
++---dye-eureka
+|   |   pom.xml
+|   |   
+|   \---src
+|       +---main
+|       |   +---java
+|       |   |   \---org
+|       |   |       \---wendu
+|       |   |           \---dye
+|       |   |                   DyeEurekaApp.java
+|       |   |                   
+|       |   \---resources
+|       |           application.yml
+|       |           
+|       \---test
+|           \---java
++---dye-gateway
+|   |   pom.xml
+|   |   
+|   \---src
+|       +---main
+|       |   +---java
+|       |   |   \---org
+|       |   |       \---wendu
+|       |   |           \---dye
+|       |   |                   DyeGatewayApp.java
+|       |   |                   
+|       |   \---resources
+|       |           application.yml
+|       |           
+|       \---test
+|           \---java
++---dye-service-base
+|   |   pom.xml
+|   |   
+|   \---src
+|       +---main
+|       |   +---java
+|       |   |   \---org
+|       |   |       \---wendu
+|       |   |           \---dye
+|       |   |               |   DyeServiceBaseApp.java
+|       |   |               |   
+|       |   |               \---base
+|       |   |                   |   BaseApi.java
+|       |   |                   |   BaseDao.java
+|       |   |                   |   BaseService.java
+|       |   |                   |   
+|       |   |                   \---impl
+|       |   |                           BaseServiceImpl.java
+|       |   |                           
+|       |   \---resources
+|       |           application.yml
+|       |           
+|       \---test
+|           \---java
++---dye-service-common
+|   |   pom.xml
+|   |   
+|   \---src
+|       +---main
+|       |   +---java
+|       |   |   \---org
+|       |   |       \---wendu
+|       |   |           \---dye
+|       |   |               +---common
+|       |   |               |       SecurityFilter.java
+|       |   |               |       
+|       |   |               +---config
+|       |   |               |       ServiceCommonConfig.java
+|       |   |               |       
+|       |   |               \---serviceapi
+|       |   |                       BaseApi.java
+|       |   |                       
+|       |   \---resources
+|       \---test
+|           \---java
++---dye-service-info
+|   |   pom.xml
+|   |   
+|   \---src
+|       +---main
+|       |   +---java
+|       |   |   \---org
+|       |   |       \---wendu
+|       |   |           \---dye
+|       |   |               |   DyeServiceInfoApp.java
+|       |   |               |   
+|       |   |               \---info
+|       |   |                   |   InfoApi.java
+|       |   |                   |   InfoDao.java
+|       |   |                   |   InfoService.java
+|       |   |                   |   
+|       |   |                   \---impl
+|       |   |                           InfoServiceImpl.java
+|       |   |                           
+|       |   \---resources
+|       |       |   application.yml
+|       |       |   
+|       |       \---mapper
+|       |               InfoDao.xml
+|       |               
+|       \---test
+|           \---java
++---dye-service-plan
+|   |   pom.xml
+|   |   
+|   \---src
+|       +---main
+|       |   +---java
+|       |   |   \---org
+|       |   |       \---wendu
+|       |   |           \---dye
+|       |   |               |   DyeServicePlanApp.java
+|       |   |               |   
+|       |   |               \---plan
+|       |   |                   +---api
+|       |   |                   |       ManagerApi.java
+|       |   |                   |       
+|       |   |                   +---dao
+|       |   |                   |       ManagerDao.java
+|       |   |                   |       
+|       |   |                   +---dto
+|       |   |                   |       PlanDto.java
+|       |   |                   |       PlanQueryDto.java
+|       |   |                   |       
+|       |   |                   \---service
+|       |   |                       |   ManagerService.java
+|       |   |                       |   
+|       |   |                       \---impl
+|       |   |                               ManagerServiceImpl.java
+|       |   |                               
+|       |   \---resources
+|       |       |   application.yml
+|       |       |   
+|       |       \---mapper
+|       |               ManagerDao.xml
+|       |               
+|       \---test
+|           \---java
++---dye-service-process
+|   |   pom.xml
+|   |   
+|   \---src
+|       +---main
+|       |   +---java
+|       |   |   \---org
+|       |   |       \---wendu
+|       |   |           \---dye
+|       |   |               |   DyeServiceProcessApp.java
+|       |   |               |   
+|       |   |               \---process
+|       |   |                   +---api
+|       |   |                   |       ProcessApi.java
+|       |   |                   |       
+|       |   |                   +---dao
+|       |   |                   |       ProcessDao.java
+|       |   |                   |       
+|       |   |                   +---dto
+|       |   |                   |       GroupCheckDto.java
+|       |   |                   |       GroupDto.java
+|       |   |                   |       GroupQueryDto.java
+|       |   |                   |       PlanQueryDto.java
+|       |   |                   |       ProcessNodeDto.java
+|       |   |                   |       ProductDto.java
+|       |   |                   |       ProductQueryDto.java
+|       |   |                   |       StoreDto.java
+|       |   |                   |       StoreQueryDto.java
+|       |   |                   |       
+|       |   |                   \---servcie
+|       |   |                       |   ProcessService.java
+|       |   |                       |   
+|       |   |                       \---impl
+|       |   |                               ProcessServiceImpl.java
+|       |   |                               
+|       |   \---resources
+|       |       |   application.yml
+|       |       |   
+|       |       \---mapper
+|       |               ProcessDao.xml
+|       |               
+|       \---test
+|           \---java
++---dye-service-report
+|   |   pom.xml
+|   |   
+|   \---src
+|       +---main
+|       |   +---java
+|       |   |   \---org
+|       |   |       \---wendu
+|       |   |           \---dye
+|       |   |               |   DyeServiceReportApp.java
+|       |   |               |   
+|       |   |               \---report
+|       |   |                   +---api
+|       |   |                   |       ChartsApi.java
+|       |   |                   |       
+|       |   |                   +---dao
+|       |   |                   |       ChartsDao.java
+|       |   |                   |       
+|       |   |                   +---model
+|       |   |                   |       MonthNumReport.java
+|       |   |                   |       ProductLevelNumReport.java
+|       |   |                   |       StoreInOutReport.java
+|       |   |                   |       TodayReport.java
+|       |   |                   |       TypeReport.java
+|       |   |                   |       
+|       |   |                   \---service
+|       |   |                       |   ChartsService.java
+|       |   |                       |   
+|       |   |                       \---impl
+|       |   |                               ChartsServiceImpl.java
+|       |   |                               
+|       |   \---resources
+|       |       |   application.yml
+|       |       |   
+|       |       \---mapper
+|       |               ChartsDao.xml
+|       |               
+|       \---test
+|           \---java
+|               \---org
+|                   \---wendu
+|                       \---dye
+\---dye-service-security
+    |   pom.xml
+    |   
+    \---src
+        +---main
+        |   +---java
+        |   |   \---org
+        |   |       \---wendu
+        |   |           \---dye
+        |   |               |   DyeServiceSecurityApp.java
+        |   |               |   
+        |   |               \---security
+        |   |                   +---api
+        |   |                   |       HomeApi.java
+        |   |                   |       LoginApi.java
+        |   |                   |       PasswordApi.java
+        |   |                   |       RoleApi.java
+        |   |                   |       UserApi.java
+        |   |                   |       
+        |   |                   +---dao
+        |   |                   |       HomeDao.java
+        |   |                   |       LoginDao.java
+        |   |                   |       PasswordDao.java
+        |   |                   |       RoleDao.java
+        |   |                   |       UserDao.java
+        |   |                   |       
+        |   |                   +---dto
+        |   |                   |       PasswordDto.java
+        |   |                   |       RoleDto.java
+        |   |                   |       UserDto.java
+        |   |                   |       
+        |   |                   \---service
+        |   |                       |   HomeService.java
+        |   |                       |   LoginService.java
+        |   |                       |   PasswordService.java
+        |   |                       |   RoleService.java
+        |   |                       |   UserService.java
+        |   |                       |   
+        |   |                       \---impl
+        |   |                               HomeServiceImpl.java
+        |   |                               LoginServiceImpl.java
+        |   |                               PasswordServiceImpl.java
+        |   |                               RoleServiceImpl.java
+        |   |                               UserServiceImpl.java
+        |   |                               
+        |   \---resources
+        |       |   application.yml
+        |       |   
+        |       \---mapper
+        |               HomeDao.xml
+        |               RoleDao.xml
+        |               UserDao.xml
+        |               
+        \---test
+            \---java
